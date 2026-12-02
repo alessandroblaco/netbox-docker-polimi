@@ -1,1 +1,1 @@
-netbox-topology-views==4.4.0
+netbox-topology-views==5.0.3

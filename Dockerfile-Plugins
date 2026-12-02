@@ -1,4 +1,4 @@
-FROM netboxcommunity/netbox:v4.4.7-3.4.2
+FROM netboxcommunity/netbox:v4.7.6-5.1.2
 
 COPY ./plugin_requirements.txt /opt/netbox/
 RUN /usr/local/bin/uv pip install -r /opt/netbox/plugin_requirements.txt
